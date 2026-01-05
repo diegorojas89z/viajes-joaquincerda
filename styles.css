@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    color: #fff;
+    background: #001f3f; /* color de respaldo si no carga el fondo */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    transition: background-image 1.5s ease-in-out;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    text-align: center;
+    padding: 25px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-container img {
+    width: 55px;
+    height: 55px;
+}
+
+header h1 {
+    font-size: 1.9em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #f0c808;
+}
+
+/* NAV */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #f0c808;
+}
+
+/* SECCIONES */
+.seccion {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 16px;
+    padding: 70px 10%;
+    margin: 40px auto;
+    max-width: 1100px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.seccion h2 {
+    text-align: center;
+    color: #f0c808;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+p {
+    text-align: center;
+    font-size: 1.1em;
+}
+
+/* BOTÓN */
+.btn {
+    display: inline-block;
+    background: #f0c808;
+    color: #222;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* GRIDS */
+.grid-destinos, .grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card, .servicio {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover, .servicio:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h3, .servicio h3 {
+    color: #f0c808;
+    margin-bottom: 10px;
+}
+
+/* CONTACTO */
+.contacto-info {
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 20px;
+    color: #ccc;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .seccion { padding: 50px 6%; }
+    header h1 { font-size: 1.5em; }
+}
